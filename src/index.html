@@ -4,80 +4,74 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Thrivetalk</title>
+    <title>ThriveTalk — Wellbeing guide</title>
+    <meta name="description" content="A portfolio demo with questions about daily routines, movement and wellbeing." />
     <link rel="stylesheet" href="css/normalize.css" />
     <link rel="stylesheet" href="css/fonts.css" />
     <link rel="stylesheet" href="css/style.min.css" />
+    <link rel="stylesheet" href="css/layout.css" />
   </head>
   <body>
-    <header>
-      <nav class="header">
+    <header id="home">
+      <nav class="header" aria-label="Main">
         <div class="header_wrapper">
-          <!-- каждый блок в обертке wrapper для того, чтобы правильно расположить элементы -->
           <div>
-            <div class="header_logo">Thrivetalk</div>
+            <div class="header_logo">ThriveTalk</div>
           </div>
 
           <div>
             <ul class="header_menu">
-              <li><a href="#">Home</a></li>
-              <li><a href="#">About</a></li>
-              <li><a href="#">Services</a></li>
-              <li><a href="#">Blog</a></li>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#topics">Topics</a></li>
+              <li><a href="#guide">Guide</a></li>
             </ul>
           </div>
 
           <div>
-            <button class="header_btn">CONTACT US</button>
+            <a class="header_btn" href="#demo">ABOUT THE DEMO</a>
           </div>
         </div>
       </nav>
       <div class="descr">
-        <div class="descr_subtitle">Thrivetalk</div>
+        <div class="descr_subtitle">Wellbeing guide</div>
         <h1 class="descr_title">
           HELPING YOU THRIVE<br />IN ALL AREAS OF LIFE
         </h1>
         <div class="descr_text">
-          Our highly talented therapists can help you with a range of issues
-          including relationships, sex, PTSD, depression, social anxiety, or
-          even just caring for yourself more.
+          What would you like to change about your day? Explore questions
+          about food, movement, rest and the space between work and home.
         </div>
         <div class="descr_block">
-          <button class="descr_btn">WHO AM I</button>
-          <div class="descr_what">WHAT DO I DO</div>
+          <a class="descr_btn" href="#about">START HERE</a>
+          <a class="descr_what" href="#topics">SEE TOPICS</a>
         </div>
       </div>
-      <img class="header_img" src="img/header_img.png" alt="header_img" />
+      <img class="header_img" src="img/header_img.png" alt="" />
     </header>
-    <section class="hands_up">
+    <section id="about" class="hands_up">
       <div class="hands_up_block">
-        <div class="hands_up_title">Why Thrive?</div>
+        <h2 class="hands_up_title">Where to start</h2>
         <div class="hands_up_descr">
-          <span>
-            Want to improve your well-being from the comfort of your own couch?
-            Are you having trouble finding the right therapist?</span
-          >
-          Here at ThriveTalk, our licensed therapists provide the same quality
-          care you would get in office from anywhere you can access your laptop
-          or mobile phone. Become your best self with ThriveTalk. Start therapy
-          now with a licensed therapist!
+          <span>Think back to a day when you felt at ease.</span>
+          Where were you? Who was there? Maybe you had time for breakfast,
+          walked part of the way home or spent an evening with a friend.
+          Pick one moment you would like to make room for again.
         </div>
       </div>
       <div>
-        <img class="hands_up_img" src="img/hands_up.jpg" alt="hands up gerl" />
+        <img class="hands_up_img" src="img/hands_up.jpg" alt="" />
       </div>
     </section>
     <section class="we">
-      <div class="we_title">ABOUT US</div>
+      <h2 class="we_title">ABOUT THIS GUIDE</h2>
       <div class="we_descr">
-        We want to help you thrive! Whether you are just looking for someone to
-        talk to, or are struggling with a mental wellness issue we’re here to
-        help. Our highly talented therapists can help you with a range of issues
-        including relationships, sex, PTSD, depression, social anxiety, or even
-        just caring for yourself more.
+        Choose a topic that matters to you. Read the questions at your own
+        pace, write down what comes to mind and skip anything you would
+        rather keep private.
       </div>
     </section>
-    <div class="title">WE CAN HELP YOU WITH</div>
+    <h2 id="topics" class="title">WELLBEING TOPICS</h2>
     <section class="help">
       <div class="help_wrapper">
         <div>
@@ -87,20 +81,17 @@
         </div>
         <div>
           <div class="help_card help_2">
-            <div class="help_text">
-              Running &<br />
-              Spinning
-            </div>
+            <div class="help_text">Running</div>
           </div>
         </div>
         <div>
           <div class="help_card help_3">
-            <div class="help_text">Pumping Iron</div>
+            <div class="help_text">Spinning</div>
           </div>
         </div>
         <div>
           <div class="help_card help_4">
-            <div class="help_text help_ss">Pumping Iron</div>
+            <div class="help_text help_ss">Home Training</div>
           </div>
         </div>
       </div>
@@ -119,113 +110,91 @@
         <div class="big_text">Gymnastics</div>
       </div>
       <div class="big_card big_5">
-        <div class="big_text">Crossfit</div>
+        <div class="big_text">CrossFit</div>
       </div>
       <div class="big_card big_6">
         <div class="big_text">Aerobics</div>
       </div>
     </section>
-    <section class="facts">
+    <section id="guide" class="facts" aria-label="Reflection guide">
       <div class="facts_block">
-        <div class="facts_title">Nutritional Plans</div>
+        <h3 class="facts_title">Meal Planning</h3>
         <div class="facts_descr">
-          Nutritional Facts on some shitty things that you don’t care about and
-          even we don’t , I need to replace this copy.
+          Which meal feels rushed on busy days? What could you prepare the night before?
         </div>
       </div>
 
       <div class="facts_block">
-        <div class="facts_title">Weight Loss</div>
+        <h3 class="facts_title">Personal Goals</h3>
         <div class="facts_descr">
-          Nutritional Facts on some shitty things that you don’t care about and
-          even we don’t , I need to replace this copy.
+          What would progress look like to you? How would you notice it in an ordinary week?
         </div>
       </div>
       <div class="facts_block">
-        <div class="facts_title">Mental Peace</div>
+        <h3 class="facts_title">Quiet Moments</h3>
         <div class="facts_descr">
-          Nutritional Facts on some shitty things that you don’t care about and
-          even we don’t , I need to replace this copy.
+          Where do you go for a little quiet? When could you spend a few minutes there?
         </div>
       </div>
       <div class="facts_block">
-        <div class="facts_title">Home Training</div>
+        <h3 class="facts_title">Home Training</h3>
         <div class="facts_descr">
-          Nutritional Facts on some shitty things that you don’t care about and
-          even we don’t , I need to replace this copy.
+          What kind of movement do you enjoy? What space and equipment do you already have at home?
         </div>
       </div>
       <div class="facts_block">
-        <div class="facts_title">Work/Life Balance</div>
+        <h3 class="facts_title">Work and Home</h3>
         <div class="facts_descr">
-          Nutritional Facts on some shitty things that you don’t care about and
-          even we don’t , I need to replace this copy.
+          When does your workday usually end? What would help you leave work behind for the evening?
         </div>
       </div>
       <div class="facts_block">
-        <div class="facts_title">Cardio</div>
+        <h3 class="facts_title">Cardio</h3>
         <div class="facts_descr">
-          Nutritional Facts on some shitty things that you don’t care about and
-          even we don’t , I need to replace this copy.
+          Think of a walk, ride or dance you enjoyed. Was it the setting, the company or the rhythm?
         </div>
       </div>
     </section>
     <section class="smile">
-      <img class="smile_img" src="img/man_sit.png" alt="smile man sit" />
+      <img class="smile_img" src="img/man_sit.png" alt="" />
       <div class="smile_block">
-        <div class="smile_title">YOU SHOULD ALSO KNOW</div>
+        <h2 class="smile_title">ONE LAST QUESTION</h2>
         <div class="smile_descr">
-          MDD affects more than 16.1 million American adults, or about 6.7%of
-          the U.S. population age 18 and older in a given year. We at
-          <span>ThriveTalk</span>
-          can help you.
+          If you had an extra half hour tomorrow, how would you spend it?
         </div>
-        <div class="smile_help"><a href="#">GET HELP NOW</a></div>
+        <div class="smile_help"><a href="#guide">REVISIT THE QUESTIONS</a></div>
       </div>
     </section>
-    <section class="contact">
+    <section id="demo" class="contact">
       <div class="contact_block">
-        <div class="contact_title">CONTACT US</div>
-        <div class="contact_subtitle">Ready. Set. Smile</div>
+        <h2 class="contact_title">ABOUT THE DEMO</h2>
+        <div class="contact_subtitle">ThriveTalk</div>
         <div class="contact_descr">
-          Take the free online assessment to see if you are a candidate and get
-          started on your journey.
+          This is a portfolio example. It does not provide therapy, assessments
+          or appointment booking.
         </div>
-        <div class="contact_help"><a href="#">GET HELP NOW</a></div>
+        <div class="contact_help"><a href="#home">BACK TO TOP</a></div>
       </div>
-      <img class="contact_img" src="img/charlos.png" alt="sport man" />
+      <img class="contact_img" src="img/charlos.png" alt="" />
     </section>
     <footer>
-      <img class="footer_img" src="img/black_gerl.png" alt="gerl smile" />
-      <div class="footer_block">
+      <img class="footer_img" src="img/black_gerl.png" alt="" />
+      <nav class="footer_block" aria-label="Footer">
         <div class="footer_descr">
-          <div class="footer_title">SOME INFO</div>
-          <div class="footer_text">
-            Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean
-            commodo ligula.
-          </div>
+          <div class="footer_title">THRIVETALK</div>
+          <a class="footer_text" href="#home">Home</a>
+          <a class="footer_text" href="#about">Where to start</a>
         </div>
         <div class="footer_descr">
-          <div class="footer_title">ENFOLD HEALTH</div>
-          <div class="footer_text">
-            Main Street 1, Olcott Buffalo, United States <br /><br />
-            +555 283 784 333<br />
-            <span
-              ><a href="office@enfold-health.com"
-                >office@enfold-health.com</a
-              ></span
-            >
-          </div>
+          <div class="footer_title">EXPLORE</div>
+          <a class="footer_text" href="#topics">Topics</a>
+          <a class="footer_text" href="#guide">Questions</a>
         </div>
         <div class="footer_descr">
-          <div class="footer_title">OFFICE HOURS</div>
-          <div class="footer_text">
-            Mo-Fr: 8:00-19:00<br />
-            Sa: 8:00-14:00<br />
-            Su: closed
-          </div>
+          <div class="footer_title">PROJECT</div>
+          <a class="footer_text" href="#demo">About the demo</a>
         </div>
-      </div>
+      </nav>
       <div class="footer_data"><span>Copyright - ThriveTalk 2017</span></div>
     </footer>
   </body>
